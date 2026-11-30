@@ -2,7 +2,7 @@
 
 **Status:** not started. Written 2026-09-09, alongside the built-in help feature.
 
-The site under `docs/`, published at <https://nmitchell24.github.io/CraftingCalculator/>, still
+The site under `docs/`, published at <https://sterlingtp.github.io/CraftingCalculator/>, still
 describes the **1.x WPF desktop app** built for No Man's Sky: its copy, feature list, screenshots,
 `CraftingCalculator.zip` download and release notes all predate the MAUI rewrite. This plan is what
 replaces it, and the reason it is worth doing now rather than later is that **the content already

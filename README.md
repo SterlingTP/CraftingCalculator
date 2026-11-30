@@ -8,9 +8,9 @@ A **.NET 10 MAUI Blazor Hybrid** app for Android, iOS and Windows, built with **
 **EF Core + SQLite**. Everything is stored in a local database on the device: no account, no network
 calls, no personal information collected.
 
-[![Unit Tests](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/unit-tests.yml)
-[![CodeQL](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/codeql-analysis.yml)
-[![Dependencies](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/dependencies.yml/badge.svg)](https://github.com/NMitchell24/CraftingCalculator/actions/workflows/dependencies.yml)
+[![Unit Tests](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/unit-tests.yml)
+[![CodeQL](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/codeql-analysis.yml)
+[![Dependencies](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/dependencies.yml/badge.svg)](https://github.com/SterlingTP/CraftingCalculator/actions/workflows/dependencies.yml)
 
 ### Screens
 
@@ -147,7 +147,7 @@ source-available under a personal-use license, not open source. See [License](#l
 Version 1.x was a WPF desktop application built for [No Man's Sky](https://www.nomanssky.com/) and
 distributed as a standalone Windows executable. Its project was deleted when this rewrite landed.
 
-The project site under `docs/` — published at <https://nmitchell24.github.io/CraftingCalculator/> —
+The project site under `docs/` — published at <https://sterlingtp.github.io/CraftingCalculator/> —
 still describes that build: its copy, feature list, screenshots, download zip and release notes are
 all 1.x and predate the MAUI app. Treat it as an archive of the desktop release until it is rewritten.
 The plan for that rewrite, which folds `docs/help/` into the site so the manual is published from the
