@@ -130,6 +130,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">
+    <PackageReference Include="Microsoft.Extensions.Validation" />
     <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3.ios" />
     <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" ExcludeAssets="all" />
   </ItemGroup>
